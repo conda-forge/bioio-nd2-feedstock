@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio-nd2
-  version: "3.0.0"
+  version: "3.0.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio_nd2-${{ version }}.tar.gz
-  sha256: 7c81816b03dfa25b15e80df32c04cd9aeb9013c5731e46b00c754653f4a4dae4
+  sha256: 15ee6c99aa978555e666ac9e1ddacfa6c7b2c0492c83eda7f0b731083c031aa9
 
 build:
   number: 0
